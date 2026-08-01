@@ -1,0 +1,157 @@
+{
+    "dataset_metadata": {
+        "total_restaurants_in_dataset": 9551,
+        "restaurants_with_valid_cuisines": 9542,
+        "unique_cuisines_discovered": 145
+    },
+    "top_3_cuisines": [
+        {
+            "rank": 1,
+            "cuisine": "North Indian",
+            "count": 3960,
+            "percentage_of_valid_restaurants": 41.5007,
+            "percentage_of_total_restaurants": 41.4616
+        },
+        {
+            "rank": 2,
+            "cuisine": "Chinese",
+            "count": 2735,
+            "percentage_of_valid_restaurants": 28.6628,
+            "percentage_of_total_restaurants": 28.6357
+        },
+        {
+            "rank": 3,
+            "cuisine": "Fast Food",
+            "count": 1986,
+            "percentage_of_valid_restaurants": 20.8132,
+            "percentage_of_total_restaurants": 20.7936
+        }
+    ],
+    "top_25_distribution": [
+        {
+            "cuisine": "North Indian",
+            "count": 3960,
+            "percentage": 41.5
+        },
+        {
+            "cuisine": "Chinese",
+            "count": 2735,
+            "percentage": 28.66
+        },
+        {
+            "cuisine": "Fast Food",
+            "count": 1986,
+            "percentage": 20.81
+        },
+        {
+            "cuisine": "Mughlai",
+            "count": 995,
+            "percentage": 10.43
+        },
+        {
+            "cuisine": "Italian",
+            "count": 764,
+            "percentage": 8.01
+        },
+        {
+            "cuisine": "Bakery",
+            "count": 745,
+            "percentage": 7.81
+        },
+        {
+            "cuisine": "Continental",
+            "count": 736,
+            "percentage": 7.71
+        },
+        {
+            "cuisine": "Cafe",
+            "count": 703,
+            "percentage": 7.37
+        },
+        {
+            "cuisine": "Desserts",
+            "count": 653,
+            "percentage": 6.84
+        },
+        {
+            "cuisine": "South Indian",
+            "count": 636,
+            "percentage": 6.67
+        },
+        {
+            "cuisine": "Street Food",
+            "count": 562,
+            "percentage": 5.89
+        },
+        {
+            "cuisine": "American",
+            "count": 390,
+            "percentage": 4.09
+        },
+        {
+            "cuisine": "Pizza",
+            "count": 381,
+            "percentage": 3.99
+        },
+        {
+            "cuisine": "Mithai",
+            "count": 380,
+            "percentage": 3.98
+        },
+        {
+            "cuisine": "Burger",
+            "count": 251,
+            "percentage": 2.63
+        },
+        {
+            "cuisine": "Thai",
+            "count": 234,
+            "percentage": 2.45
+        },
+        {
+            "cuisine": "Asian",
+            "count": 233,
+            "percentage": 2.44
+        },
+        {
+            "cuisine": "Beverages",
+            "count": 229,
+            "percentage": 2.4
+        },
+        {
+            "cuisine": "Ice Cream",
+            "count": 226,
+            "percentage": 2.37
+        },
+        {
+            "cuisine": "Mexican",
+            "count": 181,
+            "percentage": 1.9
+        },
+        {
+            "cuisine": "Biryani",
+            "count": 177,
+            "percentage": 1.85
+        },
+        {
+            "cuisine": "Seafood",
+            "count": 174,
+            "percentage": 1.82
+        },
+        {
+            "cuisine": "Healthy Food",
+            "count": 150,
+            "percentage": 1.57
+        },
+        {
+            "cuisine": "European",
+            "count": 148,
+            "percentage": 1.55
+        },
+        {
+            "cuisine": "Japanese",
+            "count": 135,
+            "percentage": 1.41
+        }
+    ]
+}
